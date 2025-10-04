@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future_scooter</title>
+    <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  />
+    <link rel="stylesheet" href="fscoter.css">
+</head>
+<body>
+    <header>
+         <nav class="nav">
+          <img src="logo.png" alt="" class="img2">
+            <img src="scoo.png" alt="" class="img3">
+            
+            
+                <div class="menu">
+                   <ul>
+                    <li>home</li>
+                    <li><a href="#about">about</a></li>
+                    <li>Products</li>
+                    <li>Brand</li>
+                   </ul>
+                
+                
+                </div>
+                <button class="btn1">Join</button>
+            
+         </nav>
+         <div class="box3" >
+           <div class="childbox">
+         <img class="img1" src="scooter.png"></div></div>
+         <div class="circle1"></div>
+        <div class="info1"> <p><pre><span class="line1">L E T ' S  R I D E  T H E </span>
+         
+       <span class="line2">FUTURE</span> 
+         
+         
+<span class="line3">Simple and charging 
+Future_scooter
+we also wnat to you ride happy</span>
+<button class="btn2">OLA-RIDE</button></pre></p></div>
+    <div class="box1"> </div>
+    <div class="box2"></div>
+    </header>
+  <section  id="about">
+  <div class="about"> 
+  
+  <div class="swipe">
+  <div class="image">
+ <img class="cover" src="ola3.png" alt="">
+ <img class="cover02"  src="scooter1.jpeg" alt="">
+ <img class="cover5"  src="scooter.png" alt="">
+  </div></div>
+  <div class="change">
+  <div class="image2">
+ <img class="cover2" src="scooter1.jpeg" alt="">
+  </div>
+  <div class="image3">
+ <img class="cover3" src="ola3.png" alt="">
+  </div></div>
+ 
+ <!-- div class="swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="ola2.jpg" /></div>
+      <div class="swiper-slide"><img src="ola3.jpg" /></div>
+      <div class="swiper-slide"><img src="tamil-samayam.jpg" /></div>
+      <div class="swiper-slide"><img src="ola3.jpg" /></div>
+      <div class="swiper-slide"><img src="ola3.jpg" /></div>
+    </div>
+
+    <Navigation buttons >
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+
+    < Pagination >
+    <div-- class="swiper-pagination"></div-->
+  </div>
+  </section>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+/*
+ const swiper = new Swiper(".swiper", {
+      slidesPerView: 3,
+      spaceBetween: 30,
+      centeredSlides: true,
+      loop: true,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });*/
+let childbox=document.getElementsByClassName("childbox")
+let circle1 = document.querySelector(".circle1");
+let box1 = document.querySelector(".box1");
+let image3 = document.querySelector(".image3");
+let cover = document.querySelector(".cover");
+let cover02 = document.querySelector(".cover02");
+let cover2 = document.querySelector(".cover2");
+let about= document.querySelector(".about");
+let image= document.querySelector(".image");
+let cover5= document.querySelector(".cover5");
+
+circle1.addEventListener("mouseenter", () => {
+  circle1.style.backgroundColor = "rgb(2, 248, 182)";
+});
+circle1.addEventListener("mouseleave", () => {
+  circle1.style.backgroundColor = "";
+});
+box1.addEventListener("mouseenter", () => {
+  box1.style.backgroundColor = "rgb(2, 248, 182)";
+});
+box1.addEventListener("mouseleave", () => {
+  box1.style.backgroundColor = "";
+});
+image3.addEventListener("click", () => {
+  cover.style.opacity=1;
+  cover.style.transform="translatex(-120%)"
+   cover02.style.opacity=0;
+    image.style.backgroundColor="rgb(200, 201, 201);"
+     about.style.backgroundColor="rgb(204, 39, 18)"
+    cover5.style.opacity=0;
+    cover02.style.transform="translatex(13%)";
+});
+cover2.addEventListener("click", () => {
+  cover02.style.opacity=1;
+  cover02.style.transform="translatex(-70%)";
+  cover.style.opacity=0;
+  cover.style.transform="translatex(14%)";
+   about.style.backgroundColor="rgb(79, 221, 243)"
+  image.style.backgroundColor="rgb(200, 201, 201);"
+      cover5.style.opacity=0;
+
+});
+
+</script>
+</body>
+</html>
